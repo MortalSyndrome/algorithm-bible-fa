@@ -1,9 +1,5 @@
 <div dir="rtl">
 
-<p align="center">
-  <img src="/Neon Flowchart Over Open Book.png" alt="آیکون الگونامه" width="160">
-</p>
-
 <h1 align="center">📘 دانشنامهٔ الگوریتم و فلوچارت</h1>
 
 <p align="center">کتاب فارسی الگوریتم و فلوچارت، از اولین قدم تا سطح حرفه‌ای</p>
