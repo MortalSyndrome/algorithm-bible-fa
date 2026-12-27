@@ -1,7 +1,7 @@
 <div dir="rtl">
 
 <p align="center">
-  <img src="/Holographic Flowchart Book Icon.png" alt="آیکون الگونامه" width="160">
+  <img src="" alt="آیکون الگونامه" width="160">
 </p>
 
 <h1 align="center">📘 دانشنامهٔ الگوریتم و فلوچارت</h1>
