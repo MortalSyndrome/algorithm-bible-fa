@@ -18,9 +18,7 @@
 - یک مسیر ۱۶ هفته‌ای برای تدریس یا خودآموزی
 
 ## 📖 شروع مطالعه
-
-👈 **[خواندن کتاب](algorithm-flowchart-encyclopedia.md)**
-
+## خواندن کتاب: https://github.com/MortalSyndrome/algorithm-bible-fa/blob/main/algorithm-flowchart-encyclopedia.md
 ## 🗺️ مسیر یادگیری
 
 | سطح | فصل‌ها | موضوع |
